@@ -22,6 +22,11 @@ commensurable with SL₂(ℤ).
 
 Author: Filip Najman.
 
+The broader Paper 60 formalization of *Automorphisms of the modular curves X_Δ(N)*
+uses these normalizer results on its Lean pin. Its checked proofs, FLT replay, and
+remaining targets are in the [Paper 60 Lean development](https://github.com/F-Najman/automorphisms_XDelta/tree/main/lean)
+and [theorem status page](https://github.com/F-Najman/automorphisms_XDelta/blob/main/lean/STATUS.md).
+
 I thank David Kurniadi Angdinata for his help with Comparator, in particular for making the challenge
 self-contained ([#1](https://github.com/F-Najman/normalizer-lean/pull/1)), so that Comparator also checks the
 definitions.
